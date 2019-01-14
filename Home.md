@@ -1,4 +1,8 @@
 # TRpinter
 Welcome to the trprinter wiki!
-Instalation
+# Title
+[Hardware](https://github.com/Gnado/trprinter/wiki/Hardware)
+
+
+## Instalation
 
