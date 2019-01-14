@@ -7,7 +7,8 @@
 
 ## GOOJPRT QR701
 ### Doc
-https://github.com/Gnado/trprinter.doc/blob/master/manual/CSN-A2%2BUser%2BManual.pdf
+[Manual](https://github.com/Gnado/trprinter.doc/blob/master/manual/CSN-A2%2BUser%2BManual.pdf)
+
 
 ### Udate firmware
-https://github.com/Gnado/trprinter.doc/raw/master/soft/trprint_set.zip
+[Downloads](https://github.com/Gnado/trprinter.doc/raw/master/soft/trprint_set.zip)
